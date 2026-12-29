@@ -34,8 +34,8 @@ their answers; it is not a new run.
 
 ## Run it
 
-GPU part: open [the Colab notebook](notebooks/colab_run.ipynb) and follow the
-first cell.
+GPU part: use [the Kaggle notebook](notebooks/kaggle_run.ipynb) or
+[the Colab notebook](notebooks/colab_run.ipynb) and follow the first cell.
 
 Tests, on any machine:
 
