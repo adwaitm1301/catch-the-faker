@@ -1,0 +1,8 @@
+numpy
+matplotlib
+torch
+transformers
+datasets
+accelerate
+# 4-bit loading, needs an NVIDIA GPU
+bitsandbytes; sys_platform == "linux"

@@ -1,0 +1,7 @@
+NOTES.md
+.venv/
+__pycache__/
+*.pyc
+.env
+results/smoke/
+*.zip
