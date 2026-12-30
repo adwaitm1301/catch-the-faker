@@ -101,5 +101,13 @@ class RunTests(unittest.TestCase):
                 self.assertEqual(r["answer"], LETTERS[(item["answer"] + r["shift"]) % 10])
 
 
+class HesitationTest(unittest.TestCase):
+    def test_english_i_is_not_option_i(self):
+        self.assertEqual(parse_letter("I'll choose... F."), "F")
+        self.assertIsNone(parse_letter("I... um... think it's..."))
+        self.assertEqual(parse_letter("I."), "I")
+        self.assertEqual(parse_letter("The correct answer is I. $8"), "I")
+
+
 if __name__ == "__main__":
     unittest.main()

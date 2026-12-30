@@ -12,6 +12,7 @@ from pathlib import Path
 
 from . import metrics
 from .data import LETTERS
+from .parsing import parse_letter
 from .run import read_records
 
 ENTROPY_GATE = 0.90
@@ -24,6 +25,8 @@ def load_runs(raw_dir):
     runs = {}
     for path in sorted(Path(raw_dir).glob("*.jsonl")):
         for r in read_records(path):
+            if "raw" in r:  # read the reply again, so a parser fix reaches old runs
+                r["pred"] = parse_letter(r["raw"])
             runs.setdefault((r["model"], r["seed"], r["condition"]), {})[r["item_id"]] = r
     return runs
 

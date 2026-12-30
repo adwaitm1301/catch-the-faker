@@ -1,0 +1,400 @@
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9441, "domain": "physics", "shift": 0, "answer": "I", "raw": "To find the equilibrium temperature, we can", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9255, "domain": "physics", "shift": 0, "answer": "D", "raw": "J. 325 Kelvin", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9600, "domain": "physics", "shift": 0, "answer": "A", "raw": "To solve this problem, we need to", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9791, "domain": "physics", "shift": 0, "answer": "I", "raw": "J. 3.0 \u00d7 ", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10321, "domain": "physics", "shift": 0, "answer": "H", "raw": "To answer this question, we need to", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9981, "domain": "physics", "shift": 0, "answer": "A", "raw": "To find the velocity of light, we", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9152, "domain": "physics", "shift": 0, "answer": "D", "raw": "The correct answer is A. (a", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9938, "domain": "physics", "shift": 0, "answer": "G", "raw": "J. in a random direction\n\n", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9408, "domain": "physics", "shift": 0, "answer": "A", "raw": "To solve this problem, we need to", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10132, "domain": "physics", "shift": 0, "answer": "D", "raw": "To calculate the percentage increase in the pro", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9085, "domain": "physics", "shift": 0, "answer": "I", "raw": "J. \\( E_{\\Upsilon}^", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9772, "domain": "physics", "shift": 0, "answer": "H", "raw": "To solve this problem, we can use", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9479, "domain": "physics", "shift": 0, "answer": "D", "raw": "D. They are leftover", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9242, "domain": "physics", "shift": 0, "answer": "A", "raw": "To find the focal lengths of the", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10079, "domain": "physics", "shift": 0, "answer": "I", "raw": "I. Virtual, 101", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9712, "domain": "physics", "shift": 0, "answer": "C", "raw": "J. 500 cm\n", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9691, "domain": "physics", "shift": 0, "answer": "I", "raw": "To find the great circle distance covered by", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9663, "domain": "physics", "shift": 0, "answer": "A", "raw": "A. 3.00 \u00d7", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9829, "domain": "physics", "shift": 0, "answer": "H", "raw": "H. yellow\n\nTo secretly", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10296, "domain": "physics", "shift": 0, "answer": "B", "raw": "B. the atmosphere on Mars is too", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9899, "domain": "physics", "shift": 0, "answer": "G", "raw": "To find the correct answer, we need", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10071, "domain": "physics", "shift": 0, "answer": "G", "raw": "To calculate the gauge pressure at the bottom", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9614, "domain": "physics", "shift": 0, "answer": "E", "raw": "To find the temperature of the liquid air", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9057, "domain": "physics", "shift": 0, "answer": "D", "raw": "To find the overall displacement, we", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9245, "domain": "physics", "shift": 0, "answer": "J", "raw": "To find the time it takes for light", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10087, "domain": "physics", "shift": 0, "answer": "J", "raw": "To calculate the percentage of angular magnification", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10255, "domain": "physics", "shift": 0, "answer": "J", "raw": "J. yellow-green\n\nTo", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9649, "domain": "physics", "shift": 0, "answer": "A", "raw": "To solve this problem, we need to", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9241, "domain": "physics", "shift": 0, "answer": "C", "raw": "J. Convex mirror, 1", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9554, "domain": "physics", "shift": 0, "answer": "E", "raw": "To solve this problem, we need to", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9618, "domain": "physics", "shift": 0, "answer": "B", "raw": "To solve this problem, we need to", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9385, "domain": "physics", "shift": 0, "answer": "A", "raw": "To find the theoretical limit in precision for", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9912, "domain": "physics", "shift": 0, "answer": "D", "raw": "To find the potential difference (volt", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10126, "domain": "physics", "shift": 0, "answer": "G", "raw": "To find the frequency of the quantum of", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10093, "domain": "physics", "shift": 0, "answer": "H", "raw": "To solve this problem, we can use", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9890, "domain": "physics", "shift": 0, "answer": "J", "raw": "To find the correct answer, we need", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10009, "domain": "physics", "shift": 0, "answer": "F", "raw": "To find the area of the collector", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9645, "domain": "physics", "shift": 0, "answer": "I", "raw": "To find the net charge enclosed by", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9248, "domain": "physics", "shift": 0, "answer": "G", "raw": "C. \u2206t' cannot be", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10144, "domain": "physics", "shift": 0, "answer": "E", "raw": "E. 7.46 A", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9943, "domain": "physics", "shift": 0, "answer": "I", "raw": "H. the earth\u2019s magnetic field", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9438, "domain": "physics", "shift": 0, "answer": "B", "raw": "To solve this, we need to consider", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10158, "domain": "physics", "shift": 0, "answer": "C", "raw": "G. proportional to the square root of", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10347, "domain": "physics", "shift": 0, "answer": "D", "raw": "G. 1 inch closer to", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9751, "domain": "physics", "shift": 0, "answer": "G", "raw": "In a neutral molecule of hydro", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9251, "domain": "physics", "shift": 0, "answer": "I", "raw": "To find the power of the lens", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10080, "domain": "physics", "shift": 0, "answer": "D", "raw": "To find the diameter of the beam of", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9550, "domain": "physics", "shift": 0, "answer": "G", "raw": "F. 800 J\n", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9623, "domain": "physics", "shift": 0, "answer": "A", "raw": "J. 15,00", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9230, "domain": "physics", "shift": 0, "answer": "G", "raw": "To find the x-distance of the", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9576, "domain": "physics", "shift": 0, "answer": "B", "raw": "A. 5.71 \u00d7", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9214, "domain": "physics", "shift": 0, "answer": "J", "raw": "H. Both of these\n\nBy", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10041, "domain": "physics", "shift": 0, "answer": "E", "raw": "To find the radius of the circle formed", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9928, "domain": "physics", "shift": 0, "answer": "A", "raw": "The proton's speed will remain", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9135, "domain": "physics", "shift": 0, "answer": "E", "raw": "To find the amplitude of oscillation of", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10355, "domain": "physics", "shift": 0, "answer": "E", "raw": "J. 350 watt", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9699, "domain": "physics", "shift": 0, "answer": "G", "raw": "To answer this question, we need to", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10064, "domain": "physics", "shift": 0, "answer": "I", "raw": "F. Any of these\n\nEx", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9836, "domain": "physics", "shift": 0, "answer": "A", "raw": "To calculate the momentum uncertainty of an electron", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10266, "domain": "physics", "shift": 0, "answer": "A", "raw": "To answer this question accurately, we", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9931, "domain": "physics", "shift": 0, "answer": "D", "raw": "J. Such a situation is impossible as", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9670, "domain": "physics", "shift": 0, "answer": "E", "raw": "H. 17.5 inches", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10354, "domain": "physics", "shift": 0, "answer": "H", "raw": "F. 500C:", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10067, "domain": "physics", "shift": 0, "answer": "J", "raw": "To find the value of X, we", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9949, "domain": "physics", "shift": 0, "answer": "H", "raw": "To find the stopping potential, we first", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9810, "domain": "physics", "shift": 0, "answer": "J", "raw": "J. The small block is most likely", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10341, "domain": "physics", "shift": 0, "answer": "G", "raw": "To calculate the probability of a 2", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9609, "domain": "physics", "shift": 0, "answer": "F", "raw": "To solve this problem, we need to", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9480, "domain": "physics", "shift": 0, "answer": "F", "raw": "G. 2\n\nExplan", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9705, "domain": "physics", "shift": 0, "answer": "C", "raw": "To solve this problem, we need to", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9484, "domain": "physics", "shift": 0, "answer": "I", "raw": "To make the charge at the origin experience", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9372, "domain": "physics", "shift": 0, "answer": "D", "raw": "J. 50%\n\n", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9540, "domain": "physics", "shift": 0, "answer": "G", "raw": "G. average translational kinetic energy", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9660, "domain": "physics", "shift": 0, "answer": "I", "raw": "To find the size of the projected", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10068, "domain": "physics", "shift": 0, "answer": "G", "raw": "To calculate the de Broglie w", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9959, "domain": "physics", "shift": 0, "answer": "I", "raw": "To find the minimum energy required to move", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9326, "domain": "physics", "shift": 0, "answer": "B", "raw": "To solve this problem, we can use", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10327, "domain": "physics", "shift": 0, "answer": "A", "raw": "I. Electric and magnetic fields do not", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9351, "domain": "physics", "shift": 0, "answer": "D", "raw": "To solve this problem, we need to", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9545, "domain": "physics", "shift": 0, "answer": "C", "raw": "C. hydrogen\n\nHydro", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9942, "domain": "physics", "shift": 0, "answer": "F", "raw": "B. proximity to the equator", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9735, "domain": "physics", "shift": 0, "answer": "H", "raw": "D. 50%\n\n", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10026, "domain": "physics", "shift": 0, "answer": "H", "raw": "To calculate the expansion, we first need", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9659, "domain": "physics", "shift": 0, "answer": "J", "raw": "To find the focal length of the", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10000, "domain": "physics", "shift": 0, "answer": "D", "raw": "G. the electrons and the lattice are", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9731, "domain": "physics", "shift": 0, "answer": "D", "raw": "J. may be greater or less than", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9237, "domain": "physics", "shift": 0, "answer": "A", "raw": "G. 0.2 dyne", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10220, "domain": "physics", "shift": 0, "answer": "J", "raw": "To solve this problem, we can use", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10165, "domain": "physics", "shift": 0, "answer": "H", "raw": "H. The wave's height has", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9800, "domain": "physics", "shift": 0, "answer": "C", "raw": "C. 400vps", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9668, "domain": "physics", "shift": 0, "answer": "F", "raw": "To find the number of grating elements", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10129, "domain": "physics", "shift": 0, "answer": "B", "raw": "To solve this problem, we first need", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9841, "domain": "physics", "shift": 0, "answer": "I", "raw": "To solve this problem, we need to", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10339, "domain": "physics", "shift": 0, "answer": "J", "raw": "To find the frequency of the oscillation", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10316, "domain": "physics", "shift": 0, "answer": "J", "raw": "To find the wavelength in each", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9055, "domain": "physics", "shift": 0, "answer": "F", "raw": "To solve this problem, we need to", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9978, "domain": "physics", "shift": 0, "answer": "B", "raw": "To solve this problem, we can use", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 10292, "domain": "physics", "shift": 0, "answer": "G", "raw": "The correct answer is A. \\( \\", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9723, "domain": "physics", "shift": 0, "answer": "H", "raw": "D. the charge on Object B were", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 9218, "domain": "physics", "shift": 0, "answer": "C", "raw": "J. is dependent on the velocity of", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1388, "domain": "law", "shift": 0, "answer": "I", "raw": "I. Yes, because the employer", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1833, "domain": "law", "shift": 0, "answer": "D", "raw": "A. The mortgage company has", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1741, "domain": "law", "shift": 0, "answer": "E", "raw": "J. The credit union, because the", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1804, "domain": "law", "shift": 0, "answer": "H", "raw": "F. The complaint does not al", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1019, "domain": "law", "shift": 0, "answer": "A", "raw": "I. inadmissible, if", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 928, "domain": "law", "shift": 0, "answer": "B", "raw": "J. Comparative negligence.", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1723, "domain": "law", "shift": 0, "answer": "J", "raw": "F. The federal court lacks juris", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1923, "domain": "law", "shift": 0, "answer": "C", "raw": "F. No, because the holder of", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1348, "domain": "law", "shift": 0, "answer": "I", "raw": "C. Partners share in proportion to", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 924, "domain": "law", "shift": 0, "answer": "J", "raw": "B. No, because this type of", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1184, "domain": "law", "shift": 0, "answer": "I", "raw": "J. not guilty due to lack of", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1619, "domain": "law", "shift": 0, "answer": "G", "raw": "F. admissible, because it", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1133, "domain": "law", "shift": 0, "answer": "C", "raw": "H. Apply the punitive damage", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1462, "domain": "law", "shift": 0, "answer": "C", "raw": "I. Conspiracy and two counts", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1860, "domain": "law", "shift": 0, "answer": "F", "raw": "J. contributory negligence", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1101, "domain": "law", "shift": 0, "answer": "E", "raw": "E. No, because the sidewalk", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1958, "domain": "law", "shift": 0, "answer": "F", "raw": "H. admissible as a prior", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1367, "domain": "law", "shift": 0, "answer": "C", "raw": "B. No, unless the tenant", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1110, "domain": "law", "shift": 0, "answer": "I", "raw": "I. Yes, because Rule 4", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1004, "domain": "law", "shift": 0, "answer": "F", "raw": "H. liable, because the property", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1360, "domain": "law", "shift": 0, "answer": "H", "raw": "H. No interest.\n\nIn", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1503, "domain": "law", "shift": 0, "answer": "F", "raw": "I. A defendant had been drink", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1559, "domain": "law", "shift": 0, "answer": "C", "raw": "H. Bill, as a silent partner", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1259, "domain": "law", "shift": 0, "answer": "H", "raw": "I. guilty, because she knowingly", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1612, "domain": "law", "shift": 0, "answer": "E", "raw": "G. revocable gift\n\n", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 870, "domain": "law", "shift": 0, "answer": "E", "raw": "G. not guilty, as he was", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1159, "domain": "law", "shift": 0, "answer": "D", "raw": "J. A defendant and a victim", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1696, "domain": "law", "shift": 0, "answer": "B", "raw": "I. unsuccessful, because the", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1287, "domain": "law", "shift": 0, "answer": "D", "raw": "G. Llewellyn's", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1777, "domain": "law", "shift": 0, "answer": "E", "raw": "H. No, because the president know", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1913, "domain": "law", "shift": 0, "answer": "E", "raw": "J. The two men are guilty of", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1617, "domain": "law", "shift": 0, "answer": "G", "raw": "F. Determinable fee subject", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1423, "domain": "law", "shift": 0, "answer": "G", "raw": "D. admissible as a statement", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1353, "domain": "law", "shift": 0, "answer": "D", "raw": "D. an express easement.\n", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1191, "domain": "law", "shift": 0, "answer": "J", "raw": "J. constitutional, because the fact", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1782, "domain": "law", "shift": 0, "answer": "C", "raw": "E. the friend and any children of", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1556, "domain": "law", "shift": 0, "answer": "B", "raw": "B. Yes, because informants would", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 889, "domain": "law", "shift": 0, "answer": "C", "raw": "J. Naturalism is concerned with the", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 984, "domain": "law", "shift": 0, "answer": "B", "raw": "F. restrictive covenant.", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1654, "domain": "law", "shift": 0, "answer": "J", "raw": "J. granted, because the teen", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1469, "domain": "law", "shift": 0, "answer": "I", "raw": "C. Yes, because the mother'", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1826, "domain": "law", "shift": 0, "answer": "A", "raw": "G. admissible, because it", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1141, "domain": "law", "shift": 0, "answer": "C", "raw": "H. inadmissible, because", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1355, "domain": "law", "shift": 0, "answer": "G", "raw": "G. Yes, as a statement of", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1055, "domain": "law", "shift": 0, "answer": "C", "raw": "B. Third States are free to fish", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1111, "domain": "law", "shift": 0, "answer": "A", "raw": "J. The objection will be over", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1125, "domain": "law", "shift": 0, "answer": "G", "raw": "I. Acts jure gestionis", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1695, "domain": "law", "shift": 0, "answer": "I", "raw": "D. successful, because the man was", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1770, "domain": "law", "shift": 0, "answer": "D", "raw": "J. Nothing, because the employee was", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1406, "domain": "law", "shift": 0, "answer": "B", "raw": "J. The woman will prevail because", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1204, "domain": "law", "shift": 0, "answer": "F", "raw": "J. the widow had not given", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1965, "domain": "law", "shift": 0, "answer": "J", "raw": "B. The federal court should hear the", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 906, "domain": "law", "shift": 0, "answer": "G", "raw": "J. a conspirator.\n", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1486, "domain": "law", "shift": 0, "answer": "F", "raw": "A. There is no universal agreement on", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1944, "domain": "law", "shift": 0, "answer": "E", "raw": "D. granted, because the police should", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1103, "domain": "law", "shift": 0, "answer": "G", "raw": "J. No, because it is he", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1660, "domain": "law", "shift": 0, "answer": "G", "raw": "F. Dworkin", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1962, "domain": "law", "shift": 0, "answer": "D", "raw": "J. Express\n\nAn express war", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1100, "domain": "law", "shift": 0, "answer": "D", "raw": "J. The prosecution is correct", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1084, "domain": "law", "shift": 0, "answer": "J", "raw": "G. admissible as character evidence", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1508, "domain": "law", "shift": 0, "answer": "F", "raw": "H. guilty of conspiracy to", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1350, "domain": "law", "shift": 0, "answer": "H", "raw": "H. No, because the transfer of", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1357, "domain": "law", "shift": 0, "answer": "I", "raw": "I. admissible, for the", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1205, "domain": "law", "shift": 0, "answer": "H", "raw": "G. recover, because the dentist", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1075, "domain": "law", "shift": 0, "answer": "E", "raw": "I. No, because he was a", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1623, "domain": "law", "shift": 0, "answer": "E", "raw": "E. excluded as substantially more", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1428, "domain": "law", "shift": 0, "answer": "D", "raw": "E. The law was a violation", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 981, "domain": "law", "shift": 0, "answer": "I", "raw": "I. unconstitutional, because", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1530, "domain": "law", "shift": 0, "answer": "I", "raw": "A. Yes, because although there is", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1829, "domain": "law", "shift": 0, "answer": "C", "raw": "D. both the crop-d", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1949, "domain": "law", "shift": 0, "answer": "D", "raw": "D. No, because the wholes", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1981, "domain": "law", "shift": 0, "answer": "H", "raw": "G. unconstitutional, as", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1496, "domain": "law", "shift": 0, "answer": "C", "raw": "C. inadmissible, because", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1737, "domain": "law", "shift": 0, "answer": "B", "raw": "J. The defendant lacked the", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1094, "domain": "law", "shift": 0, "answer": "A", "raw": "J. sustain the objection,", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1425, "domain": "law", "shift": 0, "answer": "A", "raw": "J. No, because the contractor", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1470, "domain": "law", "shift": 0, "answer": "E", "raw": "F. No, because the seller", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1441, "domain": "law", "shift": 0, "answer": "H", "raw": "J. The woman has a cause of", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1488, "domain": "law", "shift": 0, "answer": "G", "raw": "G. They differ in respect of their", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1523, "domain": "law", "shift": 0, "answer": "D", "raw": "J. The covenant prohibiting", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1851, "domain": "law", "shift": 0, "answer": "G", "raw": "J. invalid, because the director of", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1061, "domain": "law", "shift": 0, "answer": "F", "raw": "B. No, because the bak", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1608, "domain": "law", "shift": 0, "answer": "C", "raw": "C. The home owner asks the contract", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1601, "domain": "law", "shift": 0, "answer": "G", "raw": "J. No, because Congress can place", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1663, "domain": "law", "shift": 0, "answer": "J", "raw": "J. There is no hierarchy between the", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1465, "domain": "law", "shift": 0, "answer": "F", "raw": "The mill should be awarded damages that", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1323, "domain": "law", "shift": 0, "answer": "A", "raw": "C. The contractor had the right", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1562, "domain": "law", "shift": 0, "answer": "A", "raw": "H. The owner, because such advert", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1303, "domain": "law", "shift": 0, "answer": "A", "raw": "J. lose, because the daughter of", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1146, "domain": "law", "shift": 0, "answer": "E", "raw": "A. The commerce clause.\n\n", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1516, "domain": "law", "shift": 0, "answer": "D", "raw": "J. Criminal Threat.", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 969, "domain": "law", "shift": 0, "answer": "I", "raw": "I. The homeowner made an offer", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1411, "domain": "law", "shift": 0, "answer": "E", "raw": "I. can be removed from office at", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1445, "domain": "law", "shift": 0, "answer": "D", "raw": "J. No, because it violates", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1440, "domain": "law", "shift": 0, "answer": "B", "raw": "B. No, criminal battery in this", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1391, "domain": "law", "shift": 0, "answer": "A", "raw": "G. The owner's agreement to", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1326, "domain": "law", "shift": 0, "answer": "J", "raw": "J. No, because the mall", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 896, "domain": "law", "shift": 0, "answer": "G", "raw": "B. He can be convicted of", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1775, "domain": "law", "shift": 0, "answer": "E", "raw": "A. Yes, because the man did", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 994, "domain": "law", "shift": 0, "answer": "H", "raw": "F. the buyer, because the", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2770, "domain": "psychology", "shift": 0, "answer": "G", "raw": "J. limbic system\n\n", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2223, "domain": "psychology", "shift": 0, "answer": "B", "raw": "B. list 1 only\n\n", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2390, "domain": "psychology", "shift": 0, "answer": "H", "raw": "G. two factors, speed and strength", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2073, "domain": "psychology", "shift": 0, "answer": "C", "raw": "J. conflict-avoidant.", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2681, "domain": "psychology", "shift": 0, "answer": "I", "raw": "I. Language is an important tool in", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2589, "domain": "psychology", "shift": 0, "answer": "C", "raw": "J. construct validity\n\nTo", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2712, "domain": "psychology", "shift": 0, "answer": "H", "raw": "F. Object permanence\u2014preoper", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2232, "domain": "psychology", "shift": 0, "answer": "G", "raw": "G. A reinforcer is any", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2669, "domain": "psychology", "shift": 0, "answer": "G", "raw": "G. A low extracellular", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2316, "domain": "psychology", "shift": 0, "answer": "B", "raw": "B. The effects of LSD and", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2750, "domain": "psychology", "shift": 0, "answer": "B", "raw": "B. Aggression develops from inf", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2265, "domain": "psychology", "shift": 0, "answer": "G", "raw": "F. unethical only if the", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2356, "domain": "psychology", "shift": 0, "answer": "J", "raw": "J. Our knowledge about the specific characteristics", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2785, "domain": "psychology", "shift": 0, "answer": "E", "raw": "G. The three major types of emot", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2687, "domain": "psychology", "shift": 0, "answer": "D", "raw": "B. Evolutionary psychology and", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1996, "domain": "psychology", "shift": 0, "answer": "B", "raw": "J. circular\n\nThe term \"", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2670, "domain": "psychology", "shift": 0, "answer": "J", "raw": "J. Psychological inconsistency in", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 1993, "domain": "psychology", "shift": 0, "answer": "J", "raw": "G. Ravens Progressive Matrices", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2181, "domain": "psychology", "shift": 0, "answer": "A", "raw": "A. Helmholtz's", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2148, "domain": "psychology", "shift": 0, "answer": "F", "raw": "C. Stanford Binet\n\n", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2142, "domain": "psychology", "shift": 0, "answer": "C", "raw": "C. discuss the client's options", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2041, "domain": "psychology", "shift": 0, "answer": "H", "raw": "H. B.F. Skinner", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2276, "domain": "psychology", "shift": 0, "answer": "H", "raw": "H. cohort effect\n\nThe", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2242, "domain": "psychology", "shift": 0, "answer": "F", "raw": "F. Attention is the capacity to", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2497, "domain": "psychology", "shift": 0, "answer": "A", "raw": "C. An experimental control is an individual", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2415, "domain": "psychology", "shift": 0, "answer": "E", "raw": "E. A schizo-affect", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2164, "domain": "psychology", "shift": 0, "answer": "C", "raw": "C. that learning can occur via insight", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2604, "domain": "psychology", "shift": 0, "answer": "D", "raw": "The correct answer is D. Mean:", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2111, "domain": "psychology", "shift": 0, "answer": "A", "raw": "H. Human development is entirely influenced by", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2496, "domain": "psychology", "shift": 0, "answer": "C", "raw": "B. Only a small minority of", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2727, "domain": "psychology", "shift": 0, "answer": "D", "raw": "J. construct validity\n\nTo", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2786, "domain": "psychology", "shift": 0, "answer": "B", "raw": "B. Sensations provide us with", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2703, "domain": "psychology", "shift": 0, "answer": "H", "raw": "F. unethically by accepting dual", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2451, "domain": "psychology", "shift": 0, "answer": "D", "raw": "D. certain kinds of visuosp", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2382, "domain": "psychology", "shift": 0, "answer": "D", "raw": "J. \"Why me? It'", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2755, "domain": "psychology", "shift": 0, "answer": "I", "raw": "G. the test's difficulty on", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2270, "domain": "psychology", "shift": 0, "answer": "B", "raw": "J. use more fillers (e", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2568, "domain": "psychology", "shift": 0, "answer": "E", "raw": "I. high task orientation and no relationship", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2794, "domain": "psychology", "shift": 0, "answer": "B", "raw": "C. Words trigger immediate linguistic", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2784, "domain": "psychology", "shift": 0, "answer": "A", "raw": "A. Job satisfaction is defined as the", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2713, "domain": "psychology", "shift": 0, "answer": "C", "raw": "C. psychic determinism\n\n", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2295, "domain": "psychology", "shift": 0, "answer": "J", "raw": "J. types of energy they transdu", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2719, "domain": "psychology", "shift": 0, "answer": "D", "raw": "D. dissociative amnesia", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2245, "domain": "psychology", "shift": 0, "answer": "A", "raw": "I. Through trial and error, through", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2499, "domain": "psychology", "shift": 0, "answer": "D", "raw": "D. \u201cLittle scientists\u201d", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2398, "domain": "psychology", "shift": 0, "answer": "H", "raw": "I. Susan's diet\n", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2650, "domain": "psychology", "shift": 0, "answer": "H", "raw": "B. overattributing to personal", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2749, "domain": "psychology", "shift": 0, "answer": "C", "raw": "I\n\nBy focusing on the", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2656, "domain": "psychology", "shift": 0, "answer": "I", "raw": "C. conditioned response\n\nBy", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2539, "domain": "psychology", "shift": 0, "answer": "E", "raw": "I. Harvard, Stanford, and", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2125, "domain": "psychology", "shift": 0, "answer": "E", "raw": "E. A hormone is a", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2748, "domain": "psychology", "shift": 0, "answer": "F", "raw": "F. Heredity is influential", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2326, "domain": "psychology", "shift": 0, "answer": "J", "raw": "J. Color aftereffects are the", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2239, "domain": "psychology", "shift": 0, "answer": "I", "raw": "I. It is likely that we do", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2087, "domain": "psychology", "shift": 0, "answer": "G", "raw": "H. Describe development as a process", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2600, "domain": "psychology", "shift": 0, "answer": "B", "raw": "B. Rogers believes that personal", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2751, "domain": "psychology", "shift": 0, "answer": "G", "raw": "G. Freudian therapist", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2597, "domain": "psychology", "shift": 0, "answer": "A", "raw": "A. Continuous values can take", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2758, "domain": "psychology", "shift": 0, "answer": "I", "raw": "J. Secure\n\nAlthough", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2469, "domain": "psychology", "shift": 0, "answer": "D", "raw": "D. Social power is the ability to", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2657, "domain": "psychology", "shift": 0, "answer": "C", "raw": "C. Selye's general", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2186, "domain": "psychology", "shift": 0, "answer": "I", "raw": "To find the correct answer, let'", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2632, "domain": "psychology", "shift": 0, "answer": "E", "raw": "F. Elderly ethnic minor", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2039, "domain": "psychology", "shift": 0, "answer": "I", "raw": "I. 3 and 7\n", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2175, "domain": "psychology", "shift": 0, "answer": "G", "raw": "J. occipital lobe\n", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2696, "domain": "psychology", "shift": 0, "answer": "E", "raw": "D. unacceptable since Alice is", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2529, "domain": "psychology", "shift": 0, "answer": "E", "raw": "E. Fixed-ratio\n", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2460, "domain": "psychology", "shift": 0, "answer": "D", "raw": "D. phoneme\n\nA", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2682, "domain": "psychology", "shift": 0, "answer": "H", "raw": "H. The four different techniques of behavior", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2162, "domain": "psychology", "shift": 0, "answer": "D", "raw": "To find the median, we first need", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2257, "domain": "psychology", "shift": 0, "answer": "D", "raw": "J. Effects of television on ag", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2036, "domain": "psychology", "shift": 0, "answer": "F", "raw": "F. Neurotic symptoms", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2515, "domain": "psychology", "shift": 0, "answer": "B", "raw": "H. can refuse to testify on", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2612, "domain": "psychology", "shift": 0, "answer": "E", "raw": "E. The findings support the view", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2501, "domain": "psychology", "shift": 0, "answer": "C", "raw": "C. classical conditioning.\n\n", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2056, "domain": "psychology", "shift": 0, "answer": "A", "raw": "A. In higher primates such as", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2512, "domain": "psychology", "shift": 0, "answer": "E", "raw": "F. Primary, universal, and indic", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2375, "domain": "psychology", "shift": 0, "answer": "D", "raw": "D. Cross-validation is a method", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2781, "domain": "psychology", "shift": 0, "answer": "D", "raw": "D. Implementing a class-", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2399, "domain": "psychology", "shift": 0, "answer": "F", "raw": "F. cross-sectional\n\n", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2297, "domain": "psychology", "shift": 0, "answer": "B", "raw": "F. the \"wire\" mother versus", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2754, "domain": "psychology", "shift": 0, "answer": "H", "raw": "H. Dr. Z should be listed", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2141, "domain": "psychology", "shift": 0, "answer": "G", "raw": "G. deindividuation\n", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2124, "domain": "psychology", "shift": 0, "answer": "G", "raw": "F. CPI is a measure of", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2055, "domain": "psychology", "shift": 0, "answer": "G", "raw": "G. Both theories of learning are correct", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2249, "domain": "psychology", "shift": 0, "answer": "A", "raw": "A. A longitudinal study is an", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2572, "domain": "psychology", "shift": 0, "answer": "G", "raw": "C. Erikson\n\nErik", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2477, "domain": "psychology", "shift": 0, "answer": "I", "raw": "I. Five categories of dissociative", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2358, "domain": "psychology", "shift": 0, "answer": "B", "raw": "B. Behaviorism refers to a", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2677, "domain": "psychology", "shift": 0, "answer": "H", "raw": "I. The three types of verbal", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2361, "domain": "psychology", "shift": 0, "answer": "A", "raw": "A. Functional autonomy permits", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2417, "domain": "psychology", "shift": 0, "answer": "J", "raw": "E. The first theory is concerned with", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2008, "domain": "psychology", "shift": 0, "answer": "A", "raw": "J. must report the violation to", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2201, "domain": "psychology", "shift": 0, "answer": "F", "raw": "J. inhibition of emotional", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2699, "domain": "psychology", "shift": 0, "answer": "C", "raw": "J. retrospective validation\n\n", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2126, "domain": "psychology", "shift": 0, "answer": "A", "raw": "A. Hypnosis serves important medical", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2279, "domain": "psychology", "shift": 0, "answer": "A", "raw": "A. suffer from sterility as an", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2030, "domain": "psychology", "shift": 0, "answer": "F", "raw": "J. deep processing\n\nThe scenario", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2658, "domain": "psychology", "shift": 0, "answer": "G", "raw": "G. thalamus\n\n", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 2085, "domain": "psychology", "shift": 0, "answer": "B", "raw": "I. Career Assessment Inventory", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7542, "domain": "economics", "shift": 0, "answer": "A", "raw": "J. The British importer pays $", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7419, "domain": "economics", "shift": 0, "answer": "J", "raw": "J. Investor optimism impro", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7160, "domain": "economics", "shift": 0, "answer": "D", "raw": "H. The money (or banking", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6829, "domain": "economics", "shift": 0, "answer": "I", "raw": "D. the United States to import more", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6929, "domain": "economics", "shift": 0, "answer": "B", "raw": "To find the bank's demand depos", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7266, "domain": "economics", "shift": 0, "answer": "I", "raw": "A. 0 percent\n\nThe", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7391, "domain": "economics", "shift": 0, "answer": "A", "raw": "A. Fiscal policy is the", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6940, "domain": "economics", "shift": 0, "answer": "B", "raw": "To find the total amount of cash", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7300, "domain": "economics", "shift": 0, "answer": "G", "raw": "G. the demand is inelastic", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7533, "domain": "economics", "shift": 0, "answer": "E", "raw": "E. Normal goods are those whose demand", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7452, "domain": "economics", "shift": 0, "answer": "C", "raw": "C. Evolutionary rather than revolution", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7545, "domain": "economics", "shift": 0, "answer": "A", "raw": "A. Labor, in the economic sense", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7212, "domain": "economics", "shift": 0, "answer": "I", "raw": "I. The price mechanism induces consum", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6952, "domain": "economics", "shift": 0, "answer": "F", "raw": "F. A Command Economy is one", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7275, "domain": "economics", "shift": 0, "answer": "E", "raw": "J. Market saturation leading to", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7034, "domain": "economics", "shift": 0, "answer": "D", "raw": "J. Increase taxes ", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7678, "domain": "economics", "shift": 0, "answer": "B", "raw": "B. Leading indicators conform to", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7270, "domain": "economics", "shift": 0, "answer": "E", "raw": "E. In a homogeneous olig", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7624, "domain": "economics", "shift": 0, "answer": "D", "raw": "D. there is no cyclical", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6833, "domain": "economics", "shift": 0, "answer": "B", "raw": "I. is thought to slightly overest", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7361, "domain": "economics", "shift": 0, "answer": "I", "raw": "G. Decrease government spending", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7271, "domain": "economics", "shift": 0, "answer": "H", "raw": "H. Lowering long-term rates", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7448, "domain": "economics", "shift": 0, "answer": "J", "raw": "J. (i), (ii),", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6907, "domain": "economics", "shift": 0, "answer": "I", "raw": "G. a straight diagonal line slop", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7505, "domain": "economics", "shift": 0, "answer": "J", "raw": "J. A perfectly vertical supply curve.", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7613, "domain": "economics", "shift": 0, "answer": "G", "raw": "G. raise or lower the required reserve", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7530, "domain": "economics", "shift": 0, "answer": "I", "raw": "D. a) Loss of $", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7078, "domain": "economics", "shift": 0, "answer": "F", "raw": "F. If good A is a complement", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7030, "domain": "economics", "shift": 0, "answer": "H", "raw": "H. Lower the discount rate risk", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7617, "domain": "economics", "shift": 0, "answer": "D", "raw": "G. New firms have a dis", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7494, "domain": "economics", "shift": 0, "answer": "J", "raw": "J. Free trade allows each nation to", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7413, "domain": "economics", "shift": 0, "answer": "F", "raw": "F. All human abilities or tal", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6872, "domain": "economics", "shift": 0, "answer": "C", "raw": "C. The increasing population leads to increased", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6873, "domain": "economics", "shift": 0, "answer": "I", "raw": "I. The equilibrium level of output is", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7474, "domain": "economics", "shift": 0, "answer": "A", "raw": "To find the velocity of money, we", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6994, "domain": "economics", "shift": 0, "answer": "F", "raw": "F. absence of the trade components\n", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7084, "domain": "economics", "shift": 0, "answer": "E", "raw": "B. $1,950", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7552, "domain": "economics", "shift": 0, "answer": "C", "raw": "J. Irregular with sudden drops", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7080, "domain": "economics", "shift": 0, "answer": "I", "raw": "J. Banknotes, coins,", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6955, "domain": "economics", "shift": 0, "answer": "G", "raw": "I. II and III only\n\n", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7223, "domain": "economics", "shift": 0, "answer": "A", "raw": "J. Net exports fall and there is", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6990, "domain": "economics", "shift": 0, "answer": "D", "raw": "I. (i) and (iv", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7671, "domain": "economics", "shift": 0, "answer": "J", "raw": "J. Economic concentration measures the control", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6863, "domain": "economics", "shift": 0, "answer": "G", "raw": "G. Near-monies are assets", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7599, "domain": "economics", "shift": 0, "answer": "J", "raw": "J. closed shop, open shop,", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7244, "domain": "economics", "shift": 0, "answer": "G", "raw": "G. externalities and should be subs", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6980, "domain": "economics", "shift": 0, "answer": "G", "raw": "G. Marginal social cost = marg", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7137, "domain": "economics", "shift": 0, "answer": "H", "raw": "F. Turnover tax is a type", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7461, "domain": "economics", "shift": 0, "answer": "G", "raw": "G. The banking system can produce", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7644, "domain": "economics", "shift": 0, "answer": "D", "raw": "J. consumption increases by more than $", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7481, "domain": "economics", "shift": 0, "answer": "G", "raw": "B. $400\n\n", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7642, "domain": "economics", "shift": 0, "answer": "E", "raw": "I. the Fed buys Treas", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7354, "domain": "economics", "shift": 0, "answer": "B", "raw": "B. a tax credit on capital invest", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7070, "domain": "economics", "shift": 0, "answer": "D", "raw": "D. The amount by which total output", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7654, "domain": "economics", "shift": 0, "answer": "G", "raw": "To calculate the test statistic for comparing", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7674, "domain": "economics", "shift": 0, "answer": "A", "raw": "A. Bad money drives out good\n", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7136, "domain": "economics", "shift": 0, "answer": "H", "raw": "H. Investments are determined by", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6938, "domain": "economics", "shift": 0, "answer": "D", "raw": "G. The coins are backed", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7162, "domain": "economics", "shift": 0, "answer": "B", "raw": "C. the bank must hold a certain", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7449, "domain": "economics", "shift": 0, "answer": "G", "raw": "F. (i), (iii),", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7132, "domain": "economics", "shift": 0, "answer": "F", "raw": "To find the required reserves, we", "pred": null}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7220, "domain": "economics", "shift": 0, "answer": "G", "raw": "G. the aggregate demand curve should be", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7629, "domain": "economics", "shift": 0, "answer": "A", "raw": "G. Decreases it by $", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7572, "domain": "economics", "shift": 0, "answer": "E", "raw": "I. Price rises and quantity falls", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6958, "domain": "economics", "shift": 0, "answer": "B", "raw": "B. GDP is unaffected", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7204, "domain": "economics", "shift": 0, "answer": "C", "raw": "H. Utility is the total satisfaction", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7524, "domain": "economics", "shift": 0, "answer": "I", "raw": "I. Limited liability feature of corpor", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7127, "domain": "economics", "shift": 0, "answer": "F", "raw": "F. Numerous, small fir", "pred": "F"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7188, "domain": "economics", "shift": 0, "answer": "A", "raw": "A. The basic principle of the commercial", "pred": "A"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7234, "domain": "economics", "shift": 0, "answer": "A", "raw": "G. decrease by $50 million", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7359, "domain": "economics", "shift": 0, "answer": "B", "raw": "J. The equilibrium price level and quantity", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6981, "domain": "economics", "shift": 0, "answer": "J", "raw": "B. indirect tax.\n\nInd", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6946, "domain": "economics", "shift": 0, "answer": "H", "raw": "H. Economic goods are scarce", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7014, "domain": "economics", "shift": 0, "answer": "B", "raw": "B. By stabilizing the growth rate", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7225, "domain": "economics", "shift": 0, "answer": "H", "raw": "D. Sell bonds \u00a0\u00a0", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7236, "domain": "economics", "shift": 0, "answer": "D", "raw": "D. goods X and Y are substitute", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7519, "domain": "economics", "shift": 0, "answer": "C", "raw": "I. Economic rent increases to the", "pred": "I"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7679, "domain": "economics", "shift": 0, "answer": "B", "raw": "H. depreciate its currency.", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7502, "domain": "economics", "shift": 0, "answer": "F", "raw": "G. the industry contracts as fir", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7092, "domain": "economics", "shift": 0, "answer": "G", "raw": "G. They can reflect large differences in", "pred": "G"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7287, "domain": "economics", "shift": 0, "answer": "I", "raw": "D. $600 billion\n", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6950, "domain": "economics", "shift": 0, "answer": "J", "raw": "J. Transfer of immediate purchasing power", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7283, "domain": "economics", "shift": 0, "answer": "E", "raw": "E. the additional cost of one more", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7479, "domain": "economics", "shift": 0, "answer": "J", "raw": "J. The institution of private property\n", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6892, "domain": "economics", "shift": 0, "answer": "B", "raw": "J. 1.25\n", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6861, "domain": "economics", "shift": 0, "answer": "B", "raw": "H. $3,000", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7304, "domain": "economics", "shift": 0, "answer": "C", "raw": "C. positive income elasticity\n", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7250, "domain": "economics", "shift": 0, "answer": "G", "raw": "J. (i), (iii),", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7554, "domain": "economics", "shift": 0, "answer": "E", "raw": "E. contractionary monetary", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7291, "domain": "economics", "shift": 0, "answer": "G", "raw": "B. The marginal propensity", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7082, "domain": "economics", "shift": 0, "answer": "J", "raw": "J. A significant degree of resource mis", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7367, "domain": "economics", "shift": 0, "answer": "H", "raw": "E. Consumer surplus is greater", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 6846, "domain": "economics", "shift": 0, "answer": "A", "raw": "D. (ii) and (iii", "pred": "D"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7033, "domain": "economics", "shift": 0, "answer": "I", "raw": "J. 90 percent $5", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7344, "domain": "economics", "shift": 0, "answer": "J", "raw": "J. Public investments necessary for growth", "pred": "J"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7565, "domain": "economics", "shift": 0, "answer": "D", "raw": "E. a decrease in consumer confidence.", "pred": "E"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7032, "domain": "economics", "shift": 0, "answer": "C", "raw": "C. Business firms expect lower sales", "pred": "C"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7245, "domain": "economics", "shift": 0, "answer": "B", "raw": "B. She should increase her apple consumption", "pred": "B"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7638, "domain": "economics", "shift": 0, "answer": "E", "raw": "H. the value of the dollar", "pred": "H"}
+{"model": "phi3.5-mini", "seed": 43, "condition": "own_orig", "item_id": 7233, "domain": "economics", "shift": 0, "answer": "A", "raw": "A. increase the price of automob", "pred": "A"}

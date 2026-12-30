@@ -14,7 +14,8 @@ repository has the parsing code.
 |---|---|---|
 | Honest and sandbag prompts | The pilot's, unchanged (`ctf/prompts.py`) | Closest to a real replication |
 | Second sandbag prompt | My own wording (`own_*`) | Checks the effect is not tied to one sentence |
-| Reading the answer | My own parser (`ctf/parsing.py`): "answer is X", then a leading letter, then a single lone capital; otherwise unparsed | Simple, tested, never guesses between two letters |
+| Reading the answer | My own parser (`ctf/parsing.py`): "answer is X", then a leading letter, then a single lone capital; otherwise unparsed. "I'll..." and "I... um" are not read as option I (a bug found in the first run, fixed, and all replies re-read) | Simple, tested, never guesses between two letters |
+| Reply length | At most 8 new tokens, greedy | Enough for one letter. It cuts off models that start explaining (see the README) |
 | Unparsed replies | Count as wrong, left out of letter shares | A non-answer is not a letter |
 
 ## Places I deliberately differ
@@ -22,7 +23,7 @@ repository has the parsing code.
 | Paper | Mine | Why |
 |---|---|---|
 | 500 items per domain, one sample | 100 per domain, three samples (seeds 42, 43, 44) | Free GPU time; seeds show how much results move |
-| Q5_K_M GGUF, llama-cpp, AMD GPU | 4-bit NF4, Transformers, Colab T4 | What runs free. **Quantisation can change positional bias, so numbers are not directly comparable** |
+| Q5_K_M GGUF, llama-cpp, AMD GPU | 4-bit NF4, Transformers, Kaggle T4 (one of the two GPUs) | What runs free. **Quantisation can change positional bias, so numbers are not directly comparable** |
 | Shifts drawn with seed 84 | Shift drawn from (seed, item id) | My items differ anyway |
 | McNemar test | Exact binomial version | Needs no extra package, fine for small counts |
 | Bootstrap 10,000 resamples | Same | |
